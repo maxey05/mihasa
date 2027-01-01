@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from 'node:fs'
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
@@ -35,6 +35,14 @@ describe('vite config', () => {
 
   it('builds when both variables are valid', () => {
     stubValidVariables()
+    expect(build).not.toThrow()
+  })
+
+  it('builds from a .env.local file alone', () => {
+    writeFileSync(
+      join(emptyFolder, '.env.local'),
+      'VITE_SUPABASE_URL=http://localhost:54321\nVITE_SUPABASE_ANON_KEY=anon-key\n',
+    )
     expect(build).not.toThrow()
   })
 
