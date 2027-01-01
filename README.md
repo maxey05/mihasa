@@ -23,15 +23,15 @@ npm run dev
 
 ## Commands
 
-| Command | What it does |
-|---|---|
-| `npm run dev` | Starts the development server |
-| `npm run build` | Builds the site into `dist/` |
-| `npm run preview` | Serves the built site |
-| `npm run typecheck` | Checks the TypeScript types |
-| `npm run lint` | Runs ESLint |
-| `npm test` | Runs the unit tests |
-| `npm run test:e2e` | Runs the browser test against the built site |
+| Command             | What it does                                 |
+| ------------------- | -------------------------------------------- |
+| `npm run dev`       | Starts the development server                |
+| `npm run build`     | Builds the site into `dist/`                 |
+| `npm run preview`   | Serves the built site                        |
+| `npm run typecheck` | Checks the TypeScript types                  |
+| `npm run lint`      | Runs ESLint                                  |
+| `npm test`          | Runs the unit tests                          |
+| `npm run test:e2e`  | Runs the browser test against the built site |
 
 Before the first browser test, install the browser once with `npx playwright install chromium`.
 
