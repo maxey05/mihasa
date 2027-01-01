@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { isAppError } from '@/lib/app-error'
-import { parseEnv } from '@/lib/env'
+import { parseEnv } from '@/lib/parse-env'
 
 const validSource = {
   VITE_SUPABASE_URL: 'http://localhost:54321',
